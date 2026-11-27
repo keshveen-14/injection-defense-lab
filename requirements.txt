@@ -1,0 +1,8 @@
+# The mock backend + run_eval.py need nothing beyond the standard library (matplotlib optional, for the plot).
+matplotlib>=3.7
+anthropic>=0.40        # only for --backend anthropic
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+streamlit>=1.35
+pytest>=8.0
